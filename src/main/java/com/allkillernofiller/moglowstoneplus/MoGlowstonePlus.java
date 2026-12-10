@@ -41,7 +41,7 @@ public class MoGlowstonePlus {
 
 	private void fillTab(BuildCreativeModeTabContentsEvent ev)
 	{
-		if (ev.getTabKey() == TabRegistry.MOGLOWSTONE_TAB.getKey())
+		if (ev.getTabKey() == TabRegistry.MOGLOWSTONE_TAB.key())
 		{
 			ev.accept(ItemInit.GLOWSTONE_SLAB_ITEM);
 			ev.accept(ItemInit.BLACK_GLOWSTONE_SLAB_ITEM);
